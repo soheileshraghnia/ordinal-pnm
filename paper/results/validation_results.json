@@ -1,0 +1,429 @@
+{
+  "A_stationarity": [
+    {
+      "nodes": 4,
+      "h": 4,
+      "gibbs_config_tv": 0.021545978206171552,
+      "mh_config_tv": 0.028934828397879593,
+      "gibbs_marginal_tv": 0.007217089398499963,
+      "mh_marginal_tv": 0.00683695176518297,
+      "mh_acceptance": 0.3972409638554217
+    },
+    {
+      "nodes": 4,
+      "h": 3,
+      "gibbs_config_tv": 0.008436975061543483,
+      "mh_config_tv": 0.009357269770796282,
+      "gibbs_marginal_tv": 0.004076133820388031,
+      "mh_marginal_tv": 0.0051401585109648595,
+      "mh_acceptance": 0.24346987951807228
+    },
+    {
+      "nodes": 5,
+      "h": 3,
+      "gibbs_config_tv": 0.03122331334761942,
+      "mh_config_tv": 0.026887513474912292,
+      "gibbs_marginal_tv": 0.007666467096496987,
+      "mh_marginal_tv": 0.010646924343187258,
+      "mh_acceptance": 0.5523855421686747
+    }
+  ],
+  "B_recovery_mple": [
+    {
+      "n_obs": 250,
+      "edge_rmse": 0.1356211934824057,
+      "edge_bias_mean": 0.012621972652090408,
+      "edge_coverage_95": 12,
+      "n_edges": 15,
+      "threshold_diff_rmse": null,
+      "converged": true,
+      "elapsed_s": 0.6
+    },
+    {
+      "n_obs": 500,
+      "edge_rmse": 0.09541721116033887,
+      "edge_bias_mean": 0.018941578727877738,
+      "edge_coverage_95": 12,
+      "n_edges": 15,
+      "threshold_diff_rmse": 0.15673244896308874,
+      "converged": true,
+      "elapsed_s": 0.2
+    },
+    {
+      "n_obs": 1000,
+      "edge_rmse": 0.04421846350001602,
+      "edge_bias_mean": 0.010699331850553384,
+      "edge_coverage_95": 15,
+      "n_edges": 15,
+      "threshold_diff_rmse": 0.11922813135413939,
+      "converged": true,
+      "elapsed_s": 0.4
+    },
+    {
+      "n_obs": 2000,
+      "edge_rmse": 0.03378412615783615,
+      "edge_bias_mean": -0.0007335004076526222,
+      "edge_coverage_95": 14,
+      "n_edges": 15,
+      "threshold_diff_rmse": 0.09540085793227672,
+      "converged": true,
+      "elapsed_s": 0.8
+    },
+    {
+      "n_obs": 4000,
+      "edge_rmse": 0.037193397933892425,
+      "edge_bias_mean": 0.001664985471910646,
+      "edge_coverage_95": 11,
+      "n_edges": 15,
+      "threshold_diff_rmse": 0.07384997708755564,
+      "converged": true,
+      "elapsed_s": 1.3
+    }
+  ],
+  "B_heldout": [
+    {
+      "n_obs": 500,
+      "heldout_ridge": -1.5107194163773798,
+      "heldout_lasso_ebic": -1.5142871908674285,
+      "heldout_null": -1.6094379124340934,
+      "lasso_edges_kept": 7
+    },
+    {
+      "n_obs": 2000,
+      "heldout_ridge": -1.5304664324552975,
+      "heldout_lasso_ebic": -1.5305833207302297,
+      "heldout_null": -1.6094379124341942,
+      "lasso_edges_kept": 7
+    }
+  ],
+  "B_bayes": {
+    "edge_rmse": 0.06691603232900124,
+    "max_rhat": 1.0011308471248426,
+    "min_ess": 3778.0277281633844,
+    "acceptance": 0.5882777777777778,
+    "elapsed_s": 20.8
+  },
+  "C_exact_vs_mple": [
+    {
+      "seed": 71,
+      "max_edge_difference": 6.594316445335258e-05
+    },
+    {
+      "seed": 72,
+      "max_edge_difference": 0.00024079935132087504
+    },
+    {
+      "seed": 73,
+      "max_edge_difference": 2.7296299305486216e-05
+    }
+  ],
+  "D_alignment": {
+    "beta_values": [
+      0.5,
+      0.8,
+      1.0,
+      1.5,
+      2.0,
+      4.0
+    ],
+    "h_values": [
+      2,
+      4,
+      6,
+      10,
+      14
+    ],
+    "max_abs_mean": [
+      [
+        0.648,
+        0.18866666666666826,
+        0.24439999999999965,
+        0.1779999999999998,
+        0.17969230769230723
+      ],
+      [
+        0.356,
+        0.20466666666666725,
+        0.2428000000000002,
+        0.22177777777777788,
+        0.08938461538461503
+      ],
+      [
+        0.506,
+        0.47933333333333317,
+        0.4060000000000003,
+        0.35444444444444156,
+        0.1652307692307693
+      ],
+      [
+        1.0,
+        0.9553333333333345,
+        0.8612000000000009,
+        0.3582222222222204,
+        0.2738461538461544
+      ],
+      [
+        1.0,
+        1.0,
+        0.9944000000000002,
+        0.9666666666666666,
+        0.8832307692307665
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9975555555555561,
+        0.9924615384615383
+      ]
+    ],
+    "elapsed_s": 1.6
+  },
+  "E_context_response": {
+    "field_strengths": [
+      -2.0,
+      -1.5,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "mean_states": [
+      [
+        -0.878,
+        -0.419,
+        -0.404,
+        -0.32066666666666666,
+        -0.24633333333333332,
+        -0.226
+      ],
+      [
+        -0.7416666666666667,
+        -0.4093333333333333,
+        -0.2846666666666667,
+        -0.504,
+        -0.3893333333333333,
+        -0.37933333333333336
+      ],
+      [
+        -0.708,
+        -0.4126666666666667,
+        -0.41333333333333333,
+        -0.43466666666666665,
+        -0.24033333333333334,
+        -0.237
+      ],
+      [
+        -0.58,
+        -0.437,
+        -0.4136666666666667,
+        -0.48433333333333334,
+        -0.3923333333333333,
+        -0.321
+      ],
+      [
+        -0.363,
+        -0.3606666666666667,
+        -0.30766666666666664,
+        -0.388,
+        -0.23133333333333334,
+        -0.347
+      ],
+      [
+        -0.08033333333333334,
+        -0.245,
+        -0.263,
+        -0.2663333333333333,
+        -0.27466666666666667,
+        -0.118
+      ],
+      [
+        0.17033333333333334,
+        -0.24433333333333335,
+        -0.30733333333333335,
+        -0.4563333333333333,
+        -0.3443333333333333,
+        -0.366
+      ],
+      [
+        0.42633333333333334,
+        -0.162,
+        -0.2773333333333333,
+        -0.32466666666666666,
+        -0.216,
+        -0.28733333333333333
+      ],
+      [
+        0.611,
+        -0.18366666666666667,
+        -0.12966666666666668,
+        -0.33466666666666667,
+        -0.304,
+        -0.25033333333333335
+      ]
+    ],
+    "node_names": [
+      "awareness_of_God",
+      "closeness_divine",
+      "daily_spirit_exp",
+      "gratitude_prayer",
+      "positive_coping",
+      "meaning"
+    ]
+  },
+  "E_hysteresis": {
+    "field_strengths": [
+      -2.5,
+      -1.875,
+      -1.25,
+      -0.625,
+      0.0,
+      0.625,
+      1.25,
+      1.875,
+      2.5
+    ],
+    "up_means_target": [
+      -0.866,
+      -0.82275,
+      -0.71825,
+      -0.5615,
+      -0.3055,
+      -0.0395,
+      0.28825,
+      0.528,
+      0.697
+    ],
+    "down_means_target": [
+      -0.866,
+      -0.82275,
+      -0.71825,
+      -0.5615,
+      -0.3055,
+      -0.0395,
+      0.28825,
+      0.528,
+      0.697
+    ],
+    "max_gap": 0.0,
+    "coupling": "moderate (omega 0.3-0.5)"
+  },
+  "E_hysteresis_strong": {
+    "field_strengths": [
+      -2.5,
+      -1.875,
+      -1.25,
+      -0.625,
+      0.0,
+      0.625,
+      1.25,
+      1.875,
+      2.5
+    ],
+    "up_means_target": [
+      -0.9345,
+      -0.9135,
+      -0.85225,
+      -0.76425,
+      -0.62525,
+      -0.29,
+      0.05325,
+      0.354,
+      0.60775
+    ],
+    "down_means_target": [
+      -0.9345,
+      -0.9135,
+      -0.85225,
+      -0.76425,
+      -0.62525,
+      -0.29,
+      0.05325,
+      0.354,
+      0.60725
+    ],
+    "max_gap": 0.000500000000000056,
+    "coupling": "strong (omega 0.66-1.1)"
+  },
+  "F_act_of_god": {
+    "true_edges": {
+      "awareness_of_God-closeness_divine": 0.5,
+      "awareness_of_God-daily_spirit_exp": 0.45,
+      "awareness_of_God-gratitude_prayer": 0.0,
+      "awareness_of_God-positive_coping": 0.0,
+      "awareness_of_God-meaning": 0.0,
+      "closeness_divine-daily_spirit_exp": 0.0,
+      "closeness_divine-gratitude_prayer": 0.5,
+      "closeness_divine-positive_coping": 0.0,
+      "closeness_divine-meaning": 0.0,
+      "daily_spirit_exp-gratitude_prayer": 0.45,
+      "daily_spirit_exp-positive_coping": 0.0,
+      "daily_spirit_exp-meaning": 0.0,
+      "gratitude_prayer-positive_coping": 0.4,
+      "gratitude_prayer-meaning": 0.35,
+      "positive_coping-meaning": 0.3
+    },
+    "estimated_edges": {
+      "awareness_of_God-closeness_divine": 0.3796436377232898,
+      "awareness_of_God-daily_spirit_exp": 0.4244129879331201,
+      "awareness_of_God-gratitude_prayer": 0.0,
+      "awareness_of_God-positive_coping": 0.0,
+      "awareness_of_God-meaning": -0.10149800759869436,
+      "closeness_divine-daily_spirit_exp": 0.0,
+      "closeness_divine-gratitude_prayer": 0.47697332188826175,
+      "closeness_divine-positive_coping": 0.0,
+      "closeness_divine-meaning": 0.0,
+      "daily_spirit_exp-gratitude_prayer": 0.5807167661223748,
+      "daily_spirit_exp-positive_coping": 0.0,
+      "daily_spirit_exp-meaning": 0.1993678361351012,
+      "gratitude_prayer-positive_coping": 0.2925717002239315,
+      "gratitude_prayer-meaning": 0.31212645199886213,
+      "positive_coping-meaning": 0.38459001852388736
+    },
+    "edge_rmse": 0.0828402261681633,
+    "message": "proximal-gradient lasso selection + unpenalized refit on selected edges",
+    "elapsed_s": 4.5
+  },
+  "G_coping": {
+    "true_edges": {
+      "workload-worry": 0.5,
+      "workload-sleep_quality": 0.0,
+      "workload-fatigue": 0.0,
+      "workload-positive_affect": 0.0,
+      "workload-negative_affect": 0.25,
+      "worry-sleep_quality": -0.45,
+      "worry-fatigue": 0.0,
+      "worry-positive_affect": 0.0,
+      "worry-negative_affect": 0.5,
+      "sleep_quality-fatigue": -0.5,
+      "sleep_quality-positive_affect": 0.3,
+      "sleep_quality-negative_affect": 0.0,
+      "fatigue-positive_affect": 0.0,
+      "fatigue-negative_affect": 0.4,
+      "positive_affect-negative_affect": -0.4
+    },
+    "estimated_edges": {
+      "workload-worry": 0.5608032434485312,
+      "workload-sleep_quality": 0.0,
+      "workload-fatigue": 0.0,
+      "workload-positive_affect": 0.0,
+      "workload-negative_affect": 0.24482379679947935,
+      "worry-sleep_quality": -0.6237027403805077,
+      "worry-fatigue": 0.06649179189121508,
+      "worry-positive_affect": -0.047298487220063905,
+      "worry-negative_affect": 0.5773631933467336,
+      "sleep_quality-fatigue": -0.613559472577437,
+      "sleep_quality-positive_affect": 0.29431337241148603,
+      "sleep_quality-negative_affect": 0.0,
+      "fatigue-positive_affect": 0.0,
+      "fatigue-negative_affect": 0.38750337352334385,
+      "positive_affect-negative_affect": -0.3560911370877123
+    },
+    "edge_rmse": 0.06405835045076273,
+    "message": "proximal-gradient lasso selection + unpenalized refit on selected edges",
+    "elapsed_s": 4.3
+  }
+}

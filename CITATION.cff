@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite both the software
+  and the methodological sources below.
+type: software
+title: ordinal-pnm
+version: 0.1.1
+authors:
+  - name: ordinal-pnm developers
+abstract: >-
+  Ordinal Probabilistic Network Models (Ordinal PNMs) for psychological and
+  behavioral research: networks of ordered categorical variables with an
+  Ising-like interaction on ordered values and Potts-like category
+  thresholds, following the ordinal model of Finnemann et al. (2026) and the
+  ordinal Markov random field of Marsman et al. (2025).
+keywords:
+  - probabilistic network models
+  - ordinal data
+  - network psychometrics
+  - psychology
+  - markov random field
+  - generalized partial credit
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family: Finnemann
+      given: A.
+    - family: Waldorp
+      given: L.
+    - family: Borsboom
+      given: D.
+    - family: Marsman
+      given: M.
+    - family: van der Maas
+      given: H. L. J.
+  title: >-
+    A theory-construction methodology for network theories in psychology
+  journal: Psychological Methods
+  year: 2026
+  doi: "10.1037/met0000829"
